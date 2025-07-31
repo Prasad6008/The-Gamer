@@ -1,0 +1,440 @@
+#root 
+{
+  margin-top: 0px;
+  overflow: hidden;
+}
+
+.cont 
+{
+  /* border: 1px solid white; */
+  margin:45px 150px 0px 150px;
+}
+
+.navigation 
+{
+  /* border: 1px solid red; */
+  display: flex;
+  justify-content: space-between;
+  color: white;
+}
+
+/* .navigation div 
+{
+  border: 1px solid white;
+} */
+
+.navigation div:nth-child(1)
+{
+  flex: 1.5;
+}
+.navigation div:nth-child(2)
+{
+  flex: 3;
+  display: flex;
+  align-items: center;
+  text-align: left;
+}
+.navigation div:nth-child(3)
+{
+  flex: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.navigation div:nth-child(4)
+{
+  flex: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.navigation div:nth-child(3) ul
+{
+  display: flex;
+  justify-content: center;
+  width:80%;
+  text-align: center;
+  /* border: 1px solid white; */
+  padding-left: 0px;
+  margin: 0px;
+}
+
+.navigation div:nth-child(3) ul li
+{
+  list-style-type: none;
+  display: inline;
+  display: flex;
+  justify-content: space-evenly;
+  width: 100%;
+  color: rgb(255, 245, 245);
+}
+
+.button_div button
+{
+  width: 180px;
+  height: 43px;
+  padding: 10px 15px;
+  border-radius: 20px;
+  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo_box img
+{
+  width: 100%;
+}
+
+/* Font Styles */
+
+@font-face {
+  font-family: Amita-Regular;
+  src: url('../public/fonts/amita-regular.ttf');
+}
+
+@font-face {
+  font-family: Arizonia-Regular;
+  src: url('../public/fonts/Arizonia-Regular.ttf');
+}
+
+@font-face {
+  font-family: Manrope-Regular;
+  src: url('../public/fonts/Manrope-Regular.ttf');
+}
+
+@font-face {
+  font-family: IndieFlower-Regular;
+  src: url('../public/fonts/IndieFlower-Regular.ttf');
+}
+
+
+.the_gamer p
+{
+  font-family: Arizonia-Regular;
+  font-size: 25px;
+  margin: 0px;
+
+}
+
+
+.links ul li a
+{
+  font-family: IndieFlower-Regular;
+  font-size: 25px;
+  /* border: 1px solid white; */
+  margin: 0px 20px;
+  font-size: 20px;
+  color: white;
+  text-decoration:none;
+
+}
+
+.button_div button 
+{
+  font-family: IndieFlower-Regular;
+  color: white;
+  border: none;
+  background-color: #3f3c3d;
+}
+
+section 
+{
+  /* border: 1px solid white; */
+  color: white;
+  display: flex;
+}
+
+section div
+{
+  /* border: 1px solid white; */
+}
+
+section .left
+{
+  /* border: 1px solid red; */
+  flex: 1;
+  padding-top: 50px;
+  padding-left: 30px;
+}
+
+section .right
+{
+  /* border: 1px solid blue; */
+  flex: 1;
+  
+}
+
+.l-one 
+{
+  overflow: hidden;
+}
+
+.l-one , .l-two , .l-three
+{
+  width: 80%;
+}
+
+
+.l-one h1 
+{
+  font-family: Amita-Regular;
+  margin: 0px;
+  font-size: 60px;
+  font-weight: 500;
+  line-height: 90px;
+  letter-spacing: 0px;
+}
+
+.l-two p 
+{
+  font-family: Manrope-Regular;
+  font-size: 24px;
+  transition: all 1s ease-out;
+  opacity: 1;
+}
+
+.l-three
+{
+  display: flex;
+  height: 150px;
+}
+
+
+.l-three input
+{
+  /* border: 1px solid blanchedalmond; */
+  width: 98px;
+  height: 98px;
+}
+
+.l-four 
+{
+  padding: 15px 0px;
+}
+
+.l-four button:nth-child(1)
+{
+  background-color: #007AFF;
+  color: white;
+  width: 173px;
+  height: 61px;
+  border-radius: 75px;
+  font-size: 24px;
+  font-weight: 400;
+  margin-right: 20px;
+}
+
+.l-four button:nth-child(2)
+{
+  background:transparent;
+  border: 1.5px solid #8080808C;
+  color: white;
+  width: 173px;
+  height: 61px;
+  border-radius: 75px;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+
+.fade-in-out 
+{
+  animation: fadeInOut .4s ease-in;
+}
+
+@keyframes fadeInOut 
+{
+  0% {opacity: 0;}
+  100% {opacity: 1;}
+}
+
+.h-down 
+{
+  opacity: 0;
+  transform: translateY(-80px);
+  animation:  slideDown .4s ease-out forwards;
+}
+
+@keyframes slideDown 
+{
+  to 
+  {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+/* right */
+
+.right
+{
+  display: flex;
+  justify-content: right;
+  align-items: flex-start;
+  padding-right: 20px;
+}
+
+.r_images 
+{
+  width: 300px;
+  height: 551px;
+  rotate: -0.36deg;
+}
+
+/* Right */
+
+
+
+/* Try */
+
+/* Slide in from right */
+.slide_in {
+  position: relative;
+  animation: slideInLeft 0.5s ease forwards;
+}
+
+/* Slide out to left */
+.slide_out {
+  position: relative;
+  animation: slideOutRight 0.5s ease forwards;
+}
+
+@keyframes slideInLeft {
+  0% {
+    transform: translateX(150%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0%);
+    opacity: 1;
+  }
+}
+
+@keyframes slideOutRight {
+  0% {
+    transform: translateX(0%);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(150%);
+    opacity: 0;
+  }
+}
+
+
+/* Slide Down  */
+
+.slide_down {
+  position: relative;
+  animation: slideInFromTop 1s ease forwards;
+}
+
+
+@keyframes slideInFromTop {
+  0% {
+    transform: translateY(-100%);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+}
+
+.slide_down_current 
+{
+  position: relative;
+  animation: slideInFromCurrent 1s ease forwards;
+}
+
+@keyframes slideInFromCurrent {
+  0% {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(200%);
+    opacity: 1;
+  }
+}
+
+
+
+/* Reference */
+
+
+/* .headers
+{
+  border: 1px solid ;
+  height:90px;
+  overflow: hidden;
+}
+
+
+.inner {
+  position: relative;
+  top: 50%;
+  transition: all 1s ease-out;
+}
+
+.bt
+{
+  position:absolute;
+} */
+
+
+.l-one 
+{
+  height:180px;
+  overflow: hidden;
+}
+
+.inner_elements 
+{
+  position: relative;
+  top: 0%;
+  transition: all 1s ease-out;
+}
+
+
+
+/* Shadow Styles */
+
+.r-one
+{
+  /* box-shadow: 0 30px 14px -10px #F27A7A; */
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  border: none;
+}
+
+/* 
+.sha
+{
+  width: 300px;
+    height: 100px;
+    background: white;
+    box-shadow: 0 30px 20px -7px rgba(0, 0, 0, 0.3);
+    margin: 50px auto;
+    text-align: center;
+    line-height: 100px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+} */
+
+
+.r_holder 
+{
+  width: 270px;
+  height:290px;
+  border-radius: 50%;
+  position: fixed;
+  top:250px;
+  margin: 20px;
+  box-shadow: 0px 0px 70px 60px #F27A7A , inset 0 0 70px 60px;
+}
